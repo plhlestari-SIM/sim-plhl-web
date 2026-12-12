@@ -1,5 +1,5 @@
 /* Service worker SIM-PLHL: cangkang aplikasi tersedia tanpa sinyal. Panggilan ke server (Apps Script) TIDAK pernah disimpan. */
-var VERSI = '2.0.26.11.33o-mxk2iey2';
+var VERSI = '2.0.26.11.33o-mxk2utf2';
 var CACHE = 'sim-plhl-' + VERSI;
 var INTI = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'config.js'];
 var LUAR = ["https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css","https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css","https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js","https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"];
